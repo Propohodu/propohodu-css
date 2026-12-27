@@ -7140,6 +7140,7 @@ body:has(.pp-ebook-category-marker) .category-content-wrapper > hr {
     display: none !important;
 }
 /* ===== PROPOHODU NA TALÍŘI – PÁTÁ RUBRIKA ===== */
+/* ===== PROPOHODU NA TALÍŘI ===== */
 
 body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
     display: block !important;
@@ -7147,10 +7148,10 @@ body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
 
     width: 100% !important;
     max-width: none !important;
-    height: auto !important;
-    min-height: 0 !important;
 
     aspect-ratio: 1624 / 969 !important;
+    height: auto !important;
+    min-height: 0 !important;
 
     margin: 0 !important;
     padding: 0 !important;
@@ -7166,31 +7167,18 @@ body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
     overflow: hidden !important;
 }
 
-/* Skrytí původního názvu Shoptetu */
+/* Skrytí původního názvu rubriky */
 
 body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] span {
-    position: absolute !important;
-    clip-path: inset(50%) !important;
+    display: none !important;
 }
 
-/* Skrytí původních šipek */
+/* Skrytí původních šipek Shoptetu */
 
 body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::before,
 body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::after {
     display: none !important;
     content: none !important;
-}
-
-/* Počítač – vystředění páté rubriky */
-
-@media (min-width: 769px) {
-
-    body.type-posts-listing ul.subcategories.with-image > li:last-child:nth-child(odd):has(a[href*="propohodu-na-taliri"]) {
-        grid-column: 1 / -1 !important;
-        justify-self: center !important;
-        width: calc(50% - 14px) !important;
-    }
-
 }
 
 /* Mobilní zobrazení */
@@ -7199,6 +7187,11 @@ body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::after {
 
     body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
         width: 100% !important;
+        aspect-ratio: 1624 / 969 !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        background-size: 100% 100% !important;
+        background-position: center !important;
         border-radius: 18px !important;
     }
 
