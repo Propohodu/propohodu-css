@@ -7139,3 +7139,67 @@ body:has(.pp-ebook-category-marker) .category-header,
 body:has(.pp-ebook-category-marker) .category-content-wrapper > hr {
     display: none !important;
 }
+/* ===== PROPOHODU NA TALÍŘI – PÁTÁ RUBRIKA ===== */
+
+body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
+    display: block !important;
+    position: relative !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+
+    aspect-ratio: 1624 / 969 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background-image: url("https://www.propohodu.com/user/documents/upload/Propohodu_na_taliri_1624x969.png") !important;
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    border: 0 !important;
+    border-radius: 22px !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+}
+
+/* Skrytí původního názvu Shoptetu */
+
+body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] span {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+}
+
+/* Skrytí původních šipek */
+
+body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::before,
+body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Počítač – vystředění páté rubriky */
+
+@media (min-width: 769px) {
+
+    body.type-posts-listing ul.subcategories.with-image > li:last-child:nth-child(odd):has(a[href*="propohodu-na-taliri"]) {
+        grid-column: 1 / -1 !important;
+        justify-self: center !important;
+        width: calc(50% - 14px) !important;
+    }
+
+}
+
+/* Mobilní zobrazení */
+
+@media (max-width: 768px) {
+
+    body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"] {
+        width: 100% !important;
+        border-radius: 18px !important;
+    }
+
+}
