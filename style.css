@@ -7376,3 +7376,37 @@ body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::after {
  .pp-reading-grid {grid-template-columns:1fr;gap:20px}
  .prop-homepage-new .pp-reading .pp-story h3 {margin:14px 16px 16px !important}
 }
+/* Propohodu – portrét a podpis na titulní stránce */
+.prop-homepage-new .pp-about-card .pp-jana {
+ flex-direction:column !important;
+ align-self:start; width:100%; min-width:0;
+ padding-top:clamp(22px,3vw,46px);
+}
+.prop-homepage-new .pp-about-card .pp-jana img {border-radius:50% !important}
+.prop-homepage-new .pp-jana .pp-jana-sign {
+ text-align:center; margin:18px auto 0;
+ color:#524e42; font-size:15px; line-height:1.55;
+}
+.prop-homepage-new .pp-jana-sign strong {
+ display:block; font:500 26px/1.2 Georgia,serif;
+ color:#304531; margin:0 0 7px; text-wrap:balance;
+}
+.pp-jana-sign span {display:block}
+.pp-jana-sign::after {
+ content:""; display:block; width:78px; height:30px; margin:12px auto 0;
+ background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%2238%22%20viewBox%3D%220%200%20100%2038%22%20fill%3D%22none%22%20stroke%3D%22%23647956%22%20stroke-width%3D%221.55%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2031Q35%2031%2071%2014%22%2F%3E%3Cpath%20fill%3D%22%23dce6cd%22%20d%3D%22M69%2015Q77%201%2094%205Q87%2018%2069%2015ZM53%2021Q39%2016%2040%204Q55%206%2053%2021ZM34%2027Q20%2026%2017%2013Q31%2013%2034%2027ZM59%2019Q76%2016%2083%2028Q67%2032%2059%2019ZM41%2025Q55%2022%2063%2034Q48%2037%2041%2025Z%22%2F%3E%3C%2Fsvg%3E");
+}
+@media(min-width:769px) and (max-width:980px){
+ .prop-homepage-new .pp-about-section .pp-about-card {
+  grid-template-columns: minmax(0, 40%) minmax(0,1fr); gap:28px;
+ }
+ .prop-homepage-new .pp-about-card .pp-jana img {max-width:100% !important}
+}
+@media(max-width:768px){
+ .prop-homepage-new .pp-about-card .pp-jana {padding-top:0;align-self:center}
+ .prop-homepage-new .pp-about-card .pp-jana img {width:160px !important;max-width:100% !important}
+ .prop-homepage-new .pp-jana .pp-jana-sign {margin-top:10px;font-size:14px;line-height:1.45}
+ .prop-homepage-new .pp-jana-sign strong {font-size:22px;margin-bottom:4px}
+ .pp-jana-sign::after {width:58px;height:22px;margin-top:8px}
+ .prop-homepage-new .pp-about-section .pp-about-card {gap:16px}
+}
