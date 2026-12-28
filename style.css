@@ -7856,3 +7856,7 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
 .pp-map-v2 #formular .pp-map-v2-consent {
     margin-top: 18px !important;
 }
+/* MAPA – mezera pod zeleným tlačítkem */
+.pp-map-v2 #formular p.pp-map-v2-consent {
+    padding-top: 16px !important;
+}
