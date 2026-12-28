@@ -7922,3 +7922,65 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
   .pp-map-v2 .pp-moments .pp-moment p {grid-column:1/-1}
   .pp-map-v2 .pp-moments .pp-moments-end {margin-top:19px}
 }
+}
+.pp-map-v2 .pp-moments .pp-moments-grid-fix {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  align-items: stretch !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 24px 20px !important;
+  border: 1px solid #efd9cb !important;
+  border-radius: 22px !important;
+  background: #fff0e7 !important;
+  text-align: center !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix:nth-child(2) {
+  background: #fff7df !important;
+  border-color: #efdfb8 !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix:nth-child(3) {
+  background: #edf3e6 !important;
+  border-color: #d7e4cc !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix svg {
+  display: block !important;
+  width: 64px !important;
+  height: 64px !important;
+  margin: 0 auto 12px !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix h3 {
+  color: #304932 !important;
+  font-size: 23px !important;
+  line-height: 1.25 !important;
+  margin: 0 0 10px !important;
+  text-align: center !important;
+}
+.pp-map-v2 .pp-moments .pp-moment-fix p {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+.pp-map-v2 .pp-moments .pp-moments-end {
+  margin: 24px auto 0 !important;
+  text-align: center !important;
+}
+@media (max-width: 767px) {
+  .pp-map-v2 .pp-map-v2-recognition.pp-moments {
+    padding: 32px 16px !important;
+  }
+  .pp-map-v2 .pp-moments .pp-moments-grid-fix {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 520px !important;
+    gap: 14px !important;
+  }
+}
