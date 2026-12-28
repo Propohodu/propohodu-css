@@ -7847,3 +7847,12 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
         margin-bottom: -10px !important;
     }
 }
+/* MAPA – oprava překrývání textu pod tlačítkem */
+
+.pp-map-v2 #formular .pp-map-v2-widget {
+    margin-bottom: 0 !important;
+}
+
+.pp-map-v2 #formular .pp-map-v2-consent {
+    margin-top: 18px !important;
+}
