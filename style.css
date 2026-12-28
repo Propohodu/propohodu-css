@@ -7624,3 +7624,11 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
   width:100% !important;line-height:1.6 !important;
  }
 }
+/* Odsazení copyrightu na počítači */
+@media (min-width: 769px) {
+    body:has(#pp-uvod) #footer .footer-bottom,
+    body:has(#pp-uvod) #footer-bottom {
+        padding-left: 48px !important;
+        box-sizing: border-box !important;
+    }
+}
