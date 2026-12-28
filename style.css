@@ -7556,3 +7556,49 @@ body:has(.prop-homepage-new .pp-end) #footer {margin-top:0 !important}
  .pp-end-net {justify-content:center;margin-top:8px}
  .prop-homepage-new .pp-end-net a {margin:0}
 }
+/* Propohodu – sjednocení spodní části zápatí pouze na homepage */
+body:has(#pp-uvod .pp-end) :is(.content-wrapper,.content-wrapper-in,main.content,#content,.content-wide,.welcome-wrapper,.welcome,.content-inner,.homepage-box):has(.pp-end) {
+ margin-bottom:0 !important;
+ padding-bottom:0 !important;
+}
+#pp-uvod .pp-end {
+ padding-bottom:26px;
+ box-shadow:0 0 0 100vmax #eff1e7;
+ clip-path:inset(0 -100vmax);
+}
+#pp-uvod .pp-end-nav a {text-wrap:balance}
+#content #pp-uvod .pp-end-nav a[href*="e-book"] {background:transparent !important;color:#344932 !important;padding:0 !important;display:flex !important;border-radius:0 !important}
+#content #pp-uvod .pp-end-nav a[href*="e-book"]:hover {text-decoration:underline !important}
+body:has(#pp-uvod .pp-end) :is(#footer,#footer-bottom,.footer-bottom) {
+ margin-top:0 !important;
+ padding:8px 0 !important;
+ min-height:0 !important;
+ background:#eff1e7 !important;
+ color:#475541 !important;
+ border-top:0 !important;
+}
+body:has(#pp-uvod .pp-end) #footer {
+ border-top:1px solid #d5dccd !important;
+}
+body:has(#pp-uvod .pp-end) #footer :is(.footer-in,.custom-footer,.custom-footer>div,.footer-links,.footer-navigation,.footer-rows,.footer-row,.footer-bottom-wrapper,.footer-bottom,.footer-bottom-in,ul) {
+ padding-top:4px !important;
+ padding-bottom:4px !important;
+ margin-top:0 !important;
+ margin-bottom:0 !important;
+ min-height:0 !important;
+ background:transparent !important;
+}
+body:has(#pp-uvod .pp-end) :is(#footer,#footer-bottom,.footer-bottom) a {
+ color:#42583e !important;
+ text-underline-offset:3px;
+}
+body:has(#pp-uvod .pp-end) :is(#footer,#footer-bottom,.footer-bottom) a:hover {
+ text-decoration:underline !important;
+}
+body:has(#pp-uvod .pp-end) :is(#footer,#footer-bottom,.footer-bottom) a:focus-visible {
+ outline:2px solid #40593c;outline-offset:3px;
+}
+@media(max-width:800px){
+ #pp-uvod .pp-end {padding-bottom:20px}
+ body:has(#pp-uvod .pp-end) #footer li a {display:inline-block;padding:8px 0}
+}
