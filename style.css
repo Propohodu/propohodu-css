@@ -7602,3 +7602,25 @@ body:has(#pp-uvod .pp-end) :is(#footer,#footer-bottom,.footer-bottom) a:focus-vi
  #pp-uvod .pp-end {padding-bottom:20px}
  body:has(#pp-uvod .pp-end) #footer li a {display:inline-block;padding:8px 0}
 }
+/* Propohodu – poslední řádek s copyrightem na titulní stránce */
+body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom, .footer-bottom-wrapper, .footer-bottom-full, .footer-copyright),
+body:has(#pp-uvod .pp-end) #footer :is(div,section):has(a[href*="shoptet.cz"]),
+body:has(#pp-uvod .pp-end) #footer :is(.copyright, #signature, .signature, .footer-bottom-left, .footer-bottom-right) {
+ background-color:#eff1e7 !important;
+ color:#475541 !important;
+}
+body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(.copyright, #copyright, .footer-bottom-left):not(:has(.copyright, #copyright)) {
+ padding-left:clamp(16px, 3vw, 48px) !important;
+ box-sizing:border-box;
+}
+body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#signature, .signature, .footer-bottom-right):not(:has(#signature, .signature)) {
+ padding-right:clamp(16px, 3vw, 48px) !important;
+ box-sizing:border-box;
+}
+@media (max-width:767px) {
+ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(.copyright, #copyright, #signature, .signature) {
+  display:block !important;float:none !important;text-align:center !important;
+  padding:6px 16px !important;box-sizing:border-box;
+  width:100% !important;line-height:1.6 !important;
+ }
+}
