@@ -7984,3 +7984,41 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
     gap: 14px !important;
   }
 }
+/* Propohodu – finální rozložení kartiček */
+
+.pp-map-v2 .pp-map-v2-recognition h2 {
+    text-align: center !important;
+    margin-bottom: 30px !important;
+}
+
+.pp-map-v2 .pp-moments-grid-fix {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 20px !important;
+    width: 100% !important;
+}
+
+.pp-map-v2 .pp-moments-grid-fix > .pp-moment-fix {
+    flex: 1 1 0% !important;
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 24px 20px !important;
+}
+
+/* Mobilní zobrazení */
+
+@media (max-width: 767px) {
+    .pp-map-v2 .pp-moments-grid-fix {
+        flex-direction: column !important;
+        gap: 14px !important;
+    }
+
+    .pp-map-v2 .pp-moments-grid-fix > .pp-moment-fix {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+    }
+}
