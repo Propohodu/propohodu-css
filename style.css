@@ -7785,3 +7785,45 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
   .pp-map-v2 .pp-map-v2-form-heading h2 { font-size: 21px !important; }
   .pp-map-v2 .pp-map-v2-form-heading p { font-size: 13px; }
 }
+/* Mapa – zpřesnění úvodu, přidat za původní styly */
+#content .pp-map-v2 .pp-map-v2-copy > h1 {
+  color: #304932 !important;
+}
+#formular.pp-map-v2-form .pp-map-v2-form-heading h2 {
+  text-wrap: balance;
+  line-height: 1.18;
+}
+#formular.pp-map-v2-form .pp-map-v2-form-heading {
+  margin-bottom: 8px;
+}
+#formular.pp-map-v2-form .pp-map-v2-widget {
+  display: flow-root;
+  padding-block: 0 !important;
+  margin-block: 0 !important;
+}
+#formular.pp-map-v2-form .pp-map-v2-widget > div[id^="f-"] {
+  padding-block: 0 !important;
+  margin-block: 0 !important;
+}
+#formular.pp-map-v2-form .pp-map-v2-widget .ec-v-form-step-visible:has(input[type="email"]) .ec-v-form-column {
+  padding-block: 0 !important;
+  row-gap: 0 !important;
+}
+#formular.pp-map-v2-form .pp-map-v2-widget .ec-v-form-submit {
+  margin-block: 12px 0 !important;
+}
+#formular.pp-map-v2-form .pp-map-v2-consent {
+  margin-top: 8px;
+}
+/* Zrušit výšku oddělovačů v prvním kroku, i když obsahují výplň. */
+#formular .pp-map-v2-widget .ec-v-form-step-visible:has(input[type="email"]) :is(.ec-v-form-spacer,.ec-v-form-space,.ec-v-form-gap):not(:has(input,button,a,[role])) {
+  display: none !important;
+}
+#formular .pp-map-v2-widget .ec-v-form-step-visible:has(input[type="email"]) .ec-v-form-text:has(> p:only-child > br:only-child) {
+  padding-block: 0 !important;
+  margin-block: 0 !important;
+  min-height: 0 !important;
+}
+#formular .pp-map-v2-widget .ec-v-form-step-visible:has(input[type="email"]) .ec-v-form-text > p:only-child > br:only-child {
+  display: none;
+}
