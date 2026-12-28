@@ -7298,3 +7298,47 @@ body.type-posts-listing .subcategories a[href*="propohodu-na-taliri"]::after {
  .pp-voices .pp-voice {padding:18px 20px}
  .pp-voices .pp-voice p {font-size:15px !important}
 }
+/* Propohodu – samostatný blok mapy mezi produkty a představením */
+.prop-homepage-new .pp-gift {
+ display:grid;grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+ max-width:1120px;margin:0 auto;align-items:center;
+ gap:clamp(24px,3vw,44px);padding:clamp(22px,2.4vw,36px);
+ background:#f7f3e9;border:1px solid #e8dfd1;border-radius:26px;
+}
+.pp-gift .pp-gift-photo img {
+ display:block;width:100%;height:auto;border-radius:18px;
+}
+.pp-gift .pp-gift-tag {
+ display:inline-block;padding:5px 13px;background:#fbe6ab;color:#64491c;
+ border-radius:20px;font-size:12px;line-height:1.5;font-weight:600;letter-spacing:1.2px;
+}
+.prop-homepage-new .pp-gift h2 {
+ font:500 clamp(26px,2.5vw,34px)/1.14 Georgia,serif !important;
+ color:#304531 !important;margin:12px 0 !important;text-wrap:balance;
+}
+.prop-homepage-new .pp-gift p {
+ font-size:16px !important;line-height:1.6 !important;color:#423e37;
+ margin:0 0 18px !important;text-wrap:pretty;
+}
+.pp-gift .pp-gift-action {display:flex;align-items:center;gap:14px}
+.pp-gift .pp-gift-action::after {
+ content:"";width:48px;height:40px;
+ background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 42' fill='none' stroke='%23828f68' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M48 4C45 29 20 24 28 12C38 1 43 34 4 32M13 24L3 32L14 38'/%3E%3C/svg%3E");
+}
+.prop-homepage-new .pp-gift-action a {
+ display:inline-block;text-align:center;border-radius:32px;
+ padding:13px 22px;background:#496144;color:#fff !important;
+ text-decoration:none !important;font-size:15px;font-weight:600;line-height:1.5;
+}
+.prop-homepage-new .pp-gift-action a:hover {background:#31472f}
+.pp-gift-action a:focus-visible {outline:3px solid #496144;outline-offset:3px}
+.pp-gift small {display:block;margin-top:12px;font-size:13px;line-height:1.55;color:#5d5a50;text-wrap:balance}
+@media (max-width:768px) {
+ .prop-homepage-new .pp-gift {grid-template-columns:1fr;padding:16px 16px 22px;gap:18px;text-align:center}
+ .pp-gift .pp-gift-photo {max-width:420px;margin:auto}
+ .pp-gift .pp-gift-action {justify-content:center}
+ .pp-gift .pp-gift-action::after {display:none}
+ .prop-homepage-new .pp-gift p {font-size:15px !important;text-wrap:balance}
+ .prop-homepage-new .pp-gift-action a {padding:13px 14px;width:100%;max-width:310px}
+ .pp-gift small {text-wrap:balance}
+}
