@@ -8022,3 +8022,10 @@ body:has(#pp-uvod .pp-end) :is(#footer, #footer-bottom, .footer-bottom) :is(#sig
         width: 100% !important;
     }
 }
+/* Skrytí nadpisu Detailní popis produktu
+   – mentální reset a ranní rituál */
+
+#description .basic-description:has(#pp30) > h4:first-child,
+#description .basic-description:has(#rr47) > h4:first-child {
+    display: none !important;
+}
